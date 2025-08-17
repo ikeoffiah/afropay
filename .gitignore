@@ -1,0 +1,49 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+dist/
+build/
+*.min.js
+*.bundle.js
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Sensitive files
+.env
+*.key
+*.pem
+*.cert
+config.json
+secrets/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-error.log*
+
+# Testing artifacts
+coverage/
+test-results/
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Cardano-specific
+*.skey
+*.vkey
+*.addr
+*.testnet
